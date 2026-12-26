@@ -1,12 +1,7 @@
-Use Markdown Studio for Markdown prose, from the first draft to a one-word fix. Skip chat. For generated pages, change the source and regenerate.
+Use Studio for Markdown drafts and edits. Skip chat. For generated pages, edit the source and regenerate.
 
-Before each write, run `~/.local/bin/markdown-studio --session` with normal permissions. If Studio is missing or fails to print `prose/v1`, leave the file alone and suggest wording in chat. Keep the path and any harness flag on every command.
+Before each write, run `~/.local/bin/markdown-studio --session` with normal permissions. Require `prose/v1`. If Studio is missing, the probe fails or a write is unsupported or refused, suggest wording in chat only.
 
-- Pipe a new draft to `~/.local/bin/markdown-studio create FILE --as NAME --why "reason"`.
-- For edits, run `~/.local/bin/markdown-studio read FILE` first. Preserve comments and seals. Copy the address without brackets.
-- Pipe one complete paragraph, list item or quote of the same kind to `~/.local/bin/markdown-studio edit FILE ADDRESS --as NAME --why "reason"`.
-- For structure, code or formatting, pipe lines to `~/.local/bin/markdown-studio replace FILE REVISION/FIRST-LAST --as NAME --why "reason"`.
+Keep the path and any `--for` flag. See `--help` for syntax. `read` before editing. Preserve comments and seals. On conflict, reread and reconsider. Verify writes after errors or timeouts.
 
-Never bypass a refusal. On conflict, reread and reconsider. After an error or timeout, verify what landed. If blocked, suggest wording in chat.
-
-Run `~/.local/bin/markdown-studio check FILE --vale` and inspect the diff. Report failed checks and pending review. Leave acceptance to the reader. Do not start a model or wait for replies on your own.
+Run `check FILE --vale` and inspect the diff. Report failures and pending review. Only readers accept. Don’t start models or await replies unasked.
