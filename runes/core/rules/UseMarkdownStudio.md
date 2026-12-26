@@ -1,6 +1,6 @@
 Use Markdown Studio for Markdown prose, from the first draft to a one-word fix. Skip chat. For generated pages, change the source and regenerate.
 
-Before each write, run `~/.local/bin/markdown-studio --session` with normal permissions. Require `prose/v1`. Keep that path and any harness flag on every command.
+Before each write, run `~/.local/bin/markdown-studio --session` with normal permissions. If Studio is missing or fails to print `prose/v1`, leave the file alone and suggest wording in chat. Keep the path and any harness flag on every command.
 
 - Pipe a new draft to `~/.local/bin/markdown-studio create FILE --as NAME --why "reason"`.
 - For edits, run `~/.local/bin/markdown-studio read FILE` first. Preserve comments and seals. Copy the address without brackets.
