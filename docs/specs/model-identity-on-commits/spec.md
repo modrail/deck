@@ -15,6 +15,12 @@ A formatted identity MUST use `Display Name (model-id) <model-id@domain>`.
 The display and address model IDs MUST match after context normalization.
 Human authors MUST remain exact policy entries.
 
+#### Scenario: Models share a GitHub noreply address
+
+- **WHEN** the trusted policy lists two model identities with the same GitHub noreply address
+- **THEN** either model can author a commit and credit the other
+- **AND** the check rejects an unlisted identity that uses that address
+
 #### Scenario: Future version uses an existing harness
 
 - **WHEN** a commit uses `claude-fable-5.2` under an approved Claude domain

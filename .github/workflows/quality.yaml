@@ -181,7 +181,7 @@ jobs:
                   if [ -n "$MERGE_BASE" ]; then
                       from="$MERGE_BASE"
                       to="$MERGE_HEAD"
-                  elif [ -n "$PUSH_BASE" ] && ! printf '%s' "$PUSH_BASE" | grep -q '^0*$'; then
+                  elif [[ -n "$PUSH_BASE" && ! "$PUSH_BASE" =~ ^0+$ ]]; then
                       from="$PUSH_BASE"
                   fi
                   if [ "$GITHUB_REF" != "refs/heads/main" ] \
