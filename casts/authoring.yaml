@@ -8,5 +8,6 @@ runes:
     - core/skills/AgenticOntology
     - core/rules/RuneShell
     - core/rules/SkillLayout
+    - core/rules/UseMarkdownStudio
     - core/rules/ArtifactLength
     - core/rules/ScenarioTitles

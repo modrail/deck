@@ -4,6 +4,7 @@ runes:
     - core/skills/SimplifiedTechnicalEnglish
     - core/skills/ste
     - core/rules/UseSimplifiedTechnicalEnglish
+    - core/rules/UseMarkdownStudio
     - core/rules/Deslop
     - core/rules/SentenceCase
     - core/rules/WriteConciseReports
