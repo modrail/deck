@@ -1,6 +1,6 @@
-# Rune Deck
+# Modrail
 
-Rune Deck holds the skills, agents, rules and hooks that Rune installs.
+Modrail holds the skills, agents, rules and hooks that Rune installs.
 
 ## Editing rules
 
