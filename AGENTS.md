@@ -8,7 +8,7 @@ Edit shared rules in `runes/<module>/rules/`, such as `runes/core/rules/`. Leave
 
 Within `rules/`, Rune looks for the same filename in `user/`, `<provider>/<model-id>/`, then `<provider>/`. The first match wins. If it sets `mode: replace` or omits `mode`, only that variant supplies the prose.
 
-From the repository root, check the edited file with `vale --no-global FILE` and `rumdl check --no-exclude FILE`.
+From the repository root, run `REQUIRE_GATES=1 prek run -v vale rumdl --files FILE` with the edited path. Check the output for skipped or filtered files.
 
 ## Conventions
 
